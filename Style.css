@@ -1,0 +1,68 @@
+        /* Mengatur latar belakang gelap dan font Poppins */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #1a1a2e; /* Warna latar belakang yang lebih gelap */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* Styling spesifik kalkulator */
+        .calculator-card {
+            max-width: 350px;
+            background-color: #0f3460; /* Biru tua, sebagai pengganti ungu/pink */
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Gaya Tombol */
+        .btn-calc {
+            width: 100%;
+            height: 65px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-radius: 10px;
+            transition: transform 0.1s;
+            /* Memastikan teks DEL tetap di tengah (Bootstrap buttons sudah center secara default) */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-calc:active {
+            transform: scale(0.95);
+        }
+
+        /* Gaya Display */
+        #display {
+            background-color: #1e3d59; /* Biru yang lebih terang */
+            color: #ffc107; /* Kuning untuk kontras */
+            font-size: 3.5rem;
+            text-align: right;
+            padding: 10px 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Gaya Status Image */
+        #statusImage {
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Gaya Nama/NIM di Header */
+        .card-header {
+            background-color: #ffc107; /* Kuning (Yellow) */
+            color: #1a1a2e;
+            font-weight: 800;
+            border-top-left-radius: 15px !important;
+            border-top-right-radius: 15px !important;
+            padding: 10px;
+            text-align: center;
+            font-size: 1rem;
+        }
